@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    /* 页脚容器 */
+.page-footer {
+  width: 100%;
+  padding: 24px 0;
+  margin-top: 60px; /* 和上方内容拉开距离 */
+  background: linear-gradient(145deg, rgba(190, 220, 255, 0.9), rgba(235, 245, 255, 0.95));
+  border-radius: 20px 20px 0 0; /* 顶部圆角，和卡片呼应 */
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* 页脚内容区（居中） */
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+/* 页脚文字 */
+.page-footer p {
+  margin: 0;
+  color: #4a5568;
+  font-size: 100px;
+}
+
+/* 页脚链接 */
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+.footer-links a {
+  color: #4a5568;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+.footer-links a:hover {
+  color: #2b6cb0; /*  hover 时变深一点的蓝色 */
+}
+  </style>
+</head>
+<body>
+  <footer class="page-footer">
+  <div class="footer-content">
+    <p>&copy; 2026 我的技能展示页 | 设计与开发</p>
+    <div class="footer-links">
+      <a href="#about">关于</a>
+      <a href="#contact">联系</a>
+      <a href="#privacy">隐私政策</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 盒子模型</title>
+    <style>
+        .demo{
+            background-color:aqua;
+            display: inline-block;
+            border: 5px solid yellowgreen;
+            padding: 50px;
+            margin-left: 100px;
+        }
+        .border-demo{
+            background-color: yellow;
+            width: 300px;
+            height: 200px;
+            border-style: solid;
+            border-width: 10px /*0 20px 40px*/;        
+            /*遵循上 右 下 左的顺序*//*上面和下面的border-什么的样式也是这样的*/
+            border-color:blueviolet;
+            /* border-left: 10px solid brown; *//*左边这个可以单独设置盒子的左边框*/
+        }
+    </style>
+</head>
+<body>
+    <div class="demo">B站搜索桃花君莫笑</div>
+    <div class="border-demo">这是一个边框示例</div>
+</body>
+</html>
